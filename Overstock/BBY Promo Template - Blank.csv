@@ -1,0 +1,5 @@
+,,This is a Bed Bath & Beyond promotion. Promo MAP column is the lowest promotional price shown to the customer.  Enter the promotional MAP price (PROMO_MAP) for all items in the sale. ,,,,,,,,,,,
+,,Promotional MAP price must be at least a 5% discount off the site price. Items must be on site with inventory for a minimum of 14 days to be eligible and not multisource. ,,,,,,,,,,,
+,,All cells must contain a value. This template is for MAP skus only. For Non-MAP SKUs please use the Non-MAP SKU template. ,,,,,,,,,,,
+,,,,,,,,,,,,,
+PRODUCT_NAME,FULL_SKU,PARTNER_SKU,SITE_PRICE,FIRST_COST,MAP_PRICE,MAP_TYPE,PROMO_MAP,PROMO_COST,STORE,DEPT,CAT,SUB_CAT,BRAND
